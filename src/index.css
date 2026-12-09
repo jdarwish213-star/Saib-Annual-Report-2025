@@ -73,7 +73,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ================= Header ================= */
 
-/* علّق على هالكتلة لين يوصلك ملف الخط، عشان تختفي أخطاء الكونسول */
+
 
 
 .header {
@@ -113,7 +113,7 @@ a { color: inherit; text-decoration: none; }
 
 
 }
-/* يحجز مكان الهيدر الثابت، والهيرو يبدأ تحته بطوله الكامل */
+
 .header-spacer {
   height: var(--header-height); /* 114px */
 }
@@ -124,18 +124,17 @@ a { color: inherit; text-decoration: none; }
   height: var(--inner-h);
   margin: 0 auto;
   display: grid;
-  /* 718fr + 694fr: على شاشة 1920 تطلع بالضبط 718px و694px،
-     وعلى الشاشات الأصغر تتقلص بنفس النسبة */
+ 
   grid-template-columns: minmax(0, 718fr) var(--logo-w) minmax(0, 694fr);
   align-items: center;
 }
 
-/* العربية: أقصى اليسار */
+
 .header__lang {
   justify-self: start;
 }
 
-/* المنيو: أقصى اليمين */
+
 .header__menu {
   justify-self: end;
 }
@@ -165,7 +164,7 @@ a { color: inherit; text-decoration: none; }
   color: rgba(71, 75, 85, 1);
 }
 
-/* أيقونة التنزيل 51 × 45 */
+
 .header__lang-icon {
   width: var(--lang-icon-w);
   height: var(--lang-icon-h);
@@ -181,7 +180,7 @@ a { color: inherit; text-decoration: none; }
   color: rgba(71, 75, 85, 1);
 }
 
-/* اللوجو: العمود الأوسط 284 × 83 */
+
 .header__logo {
   width: var(--logo-w);
   height: var(--logo-h);
@@ -200,15 +199,15 @@ a { color: inherit; text-decoration: none; }
 .hero {
   --hero-h: 966px;
   --content-left: 220px;
-  --content-bottom: 355px;   /* 475 من أعلى الصفحة - 114 ارتفاع الهيدر */
+  --content-bottom: 355px;   
   --content-w: 606px;
   --content-h: 250px;
   --content-pad: 16px;
   --content-gap: 16px;
 
-  --title-size: 120px;    /* مستنتج: ارتفاع العنوان 140px */
+  --title-size: 120px;   
   --title-lh: 110.00000000000001%;
-  --btn-w: 276px;         /* 606 - 165 - 165 */
+  --btn-w: 276px;         
   --btn-h: 62px;
 
   position: relative;
@@ -269,7 +268,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ================= Hero arrows ================= */
 
-/* ================= Hero arrows ================= */
+
 
 .hero__arrows {
   position: fixed;
@@ -367,14 +366,7 @@ a { color: inherit; text-decoration: none; }
   display: block;
 }
 
-/* =================================
-   MENU PANEL (يدخل من اليمين)
-================================= */
 
-
-/* =================================
-   MENU PANEL
-================================= */
 
 /* =================================
    MENU PANEL
@@ -529,13 +521,13 @@ a { color: inherit; text-decoration: none; }
 
 @keyframes menuArrowRise {
 
-  /* الصورة تبدأ كاملة تحت الشاشة */
+ 
   0% {
     transform: translateY(100%);
     opacity: 1;
   }
 
-  /* تصعد بالكامل إلى الأعلى */
+
   100% {
     transform: translateY(-100%);
     opacity: 1;
@@ -569,9 +561,7 @@ a { color: inherit; text-decoration: none; }
 
 }
 
-/* =================================
-   Overview Yellow Arrow (داخل الهيرو)
-================================= */
+
 
 /* =================================
    HERO OVERVIEW ARROW
@@ -589,17 +579,17 @@ a { color: inherit; text-decoration: none; }
 .hero__overview-arrow {
   position: absolute;
 
-  /* إزاحة الصورة لليسار لتظهر مقصوصة قليلاً */
+
   left: -150px;
 
-  /* حجم الصورة */
+
   width: 1404.27px;
   height: auto;
 
   object-fit: contain;
   object-position: bottom left;
 
-  /* بداية الحركة من أسفل الهيرو */
+  
   top: 100%;
 
   pointer-events: none;
@@ -650,7 +640,7 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: stretch;
   justify-content: center;
-  gap: 24px; /* FIX: فيجما 24px (كان 20px) → 3×304 + 2×24 = 960 */
+  gap: 24px; 
 
   background: #FFFFFF;
   box-sizing: border-box;
@@ -702,7 +692,6 @@ a { color: inherit; text-decoration: none; }
   border-color: rgba(255, 212, 0, 1);
 }
 
-/* منع تأثير Hover على الزر الأول */
 .navigation-tabs__button.active:hover {
   background: rgba(255, 212, 0, 1);
   color: #fff;
@@ -711,8 +700,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ================= Performance ================= */
 
-/* FIX: فيجما → x = 141 وعرض 1643
-   (قبل: left:80 + margin-left:141 على الـ content → x=221، والعرض 1366 بسبب calc(100% - 277px)) */
+
 .performance {
   position: relative;
   top: 146.29px;
@@ -732,7 +720,7 @@ a { color: inherit; text-decoration: none; }
 
   display: flex;
   flex-direction: column;
-  gap: 16px; /* FIX: فيجما 16px (كان 12px) → الوصف يبدأ عند y=74 */
+  gap: 16px;
 }
 
 .performance__title {
@@ -823,7 +811,7 @@ a { color: inherit; text-decoration: none; }
 /* CARD */
 .awards__card {
   position: relative;
-  top: 48.5px; /* FIX: فيجما 173.5 = 125 (viewport) + 48.5 (كان 72 → 197) */
+  top: 48.5px;
   
   margin-right: 20px;
   
@@ -941,11 +929,10 @@ overflow: hidden;
 .certificates__cards {
   position: absolute;
 
-  top: 120px;   /* FIX: فيجما y=120 (كان 132.02) */
-  left: 0;      /* FIX: فيجما x=0 (كان 28.82) */
-  right: 0;     /* FIX: (كان 28.82) */
-  bottom: 0;    /* FIX: (كان 12.02) */
-
+  top: 120px;   
+  left: 0;      
+  right: 0;     
+  bottom: 0;    
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -956,7 +943,7 @@ overflow: hidden;
 .certificates__card {
   position: relative;
 
-  flex: 0 0 462.63px; /* FIX: فيجما 462.63 × 194.03 (كان 405 × 170) */
+  flex: 0 0 462.63px; 
 
   width: 462.63px;
   height: 194.03px;
@@ -1021,7 +1008,7 @@ transition: transform 0.3s ease;
   margin-left: 141px;
   margin-right: 136px;
 
-  width: 1643px; /* FIX: فيجما 1643 (كان 1743) */
+  width: 1643px;
   height: 478px;
 
   background:transparent;
@@ -1037,7 +1024,7 @@ transition: transform 0.3s ease;
 
   font-size: 40px;
   font-weight: 600;
-  line-height: 120%; /* FIX: فيجما ارتفاع النص 48 = 40 × 120% */
+  line-height: 120%; 
   color:rgba(71, 75, 85, 1);
 
 }
@@ -1046,15 +1033,15 @@ transition: transform 0.3s ease;
 
 .financial-highlights__list {
   position: absolute;
-  top: 120px;  /* FIX: فيجما y=120 (كان 80) */
-  left: 0;     /* FIX: فيجما x=0 (كان 15) */
+  top: 120px; 
+  left: 0;     
 
-  width: 1628px; /* FIX: فيجما 1628 (كان 100%) */
+  width: 1628px; 
 
   display: grid;
-  grid-template-columns: repeat(3, 500px); /* FIX: كروت 500 ثابتة */
-  column-gap: 64px; /* FIX: فيجما x=0 / 564 / 1128 */
-  row-gap: 40px;    /* FIX: فيجما صف ثاني y=199 = 159 + 40 */
+  grid-template-columns: repeat(3, 500px); 
+  column-gap: 64px; 
+  row-gap: 40px;   
 }
 
 /* CARD */
@@ -1062,7 +1049,7 @@ transition: transform 0.3s ease;
 .financial-highlights__card {
   height: 159px;
   width: 500px;
-  padding: 8px; /* FIX: فيجما النص يبدأ x=8, y=8 (كان 20px 24px) */
+  padding: 8px; 
   display: flex;
   flex-direction: column;
   margin-bottom: 0;
@@ -1242,16 +1229,12 @@ max-height: 58px;
 }
 
 
-/* =========================
-   NOT FOUND PAGE (v2)
-   استبدلي بلوك NOT FOUND القديم كامل بهالكود
-   (من تعليق NOT FOUND PAGE لحد @media (max-width: 480px) تبعه)
-========================= */
+
 
 .not-found {
   width: 100%;
   min-height: 100vh;
-  /* تعويض الـ zoom تبع 1489–1919: بدونه الصفحة بتكون أقصر من الشاشة وما بتتوسّط */
+  
   min-height: calc(100dvh / var(--page-scale, 1));
   box-sizing: border-box;
   display: flex;
@@ -1263,7 +1246,7 @@ max-height: 58px;
   text-align: center;
 }
 
-/* البطاقة بالنص */
+
 .not-found__content {
   position: relative;
   width: 100%;
@@ -1280,7 +1263,7 @@ max-height: 58px;
   box-shadow: 0 20px 60px rgba(71, 75, 85, 0.14);
 }
 
-/* شريط أصفر أعلى البطاقة */
+
 .not-found__content::before {
   content: "";
   position: absolute;
@@ -1291,7 +1274,7 @@ max-height: 58px;
   background: var(--saib-yellow);
 }
 
-/* أيقونة التحذير: تعرّف إنها صفحة خطأ */
+
 .not-found__icon {
   width: 88px;
   height: 88px;
@@ -1336,7 +1319,7 @@ max-height: 58px;
   color: var(--gray-300);
 }
 
-/* زر واحد فقط */
+
 .not-found__btn {
   display: inline-flex;
   align-items: center;
@@ -1509,7 +1492,7 @@ max-height: 58px;
   .financial-highlights__list {
     width: 100%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px; /* أضيف عشان القيم الجديدة (64/40) ما تأثر على الشاشات الصغيرة */
+    gap: 20px; 
   }
 
   .financial-highlights__card {
@@ -2113,10 +2096,7 @@ max-height: 58px;
 }
 
 
-/* =========================================
-   RESPONSIVE: 1193px - 1488px
-   Keep desktop design and section order
-========================================= */
+
 
 /* =========================================
    RESPONSIVE: 1193px - 1488px
@@ -2443,10 +2423,6 @@ max-height: 58px;
 
 }
 
-/* =========================================
-   DESKTOP 1489px → 1919px
-   نفس تصميم فيجما (1920px) بنفس البكسلات، مع تصغير تناسبي
-========================================= */
 @media (min-width: 1489px) and (max-width: 1919px) {
   html,
   body {
