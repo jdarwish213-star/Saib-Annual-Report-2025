@@ -1,4 +1,5 @@
 
+import { Link } from "react-router-dom";
 
 export default function NotFound() {
   return (
@@ -19,7 +20,9 @@ export default function NotFound() {
           Sorry, the page you are looking for doesn't exist or has been moved.
         </p>
 
-        <Link to="/" className="not-found__btn">Back to home</a>
+       <Link to="/" className="not-found__btn">
+                   Back to home
+       </Link>
       </div>
     </main>
   );
