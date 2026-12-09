@@ -1,4 +1,4 @@
-// إذا مشروعك يستخدم react-router، بدّلي <a href="/"> بـ <Link to="/">
+
 
 export default function NotFound() {
   return (
@@ -19,7 +19,7 @@ export default function NotFound() {
           Sorry, the page you are looking for doesn't exist or has been moved.
         </p>
 
-        <a href="/" className="not-found__btn">Back to home</a>
+        <Link to="/" className="not-found__btn">Back to home</a>
       </div>
     </main>
   );
