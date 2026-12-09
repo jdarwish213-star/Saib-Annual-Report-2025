@@ -33,11 +33,10 @@ const Hero = () => {
     const onScroll = () => {
       const hero = heroRef.current;
       if (!hero) return;
-
-      // نهاية قسم Hero بالنسبة للشاشة
+ 
       const heroBottom = hero.getBoundingClientRect().bottom;
 
-      // الشريط الأصفر فقط يتحرك مع نهاية Hero
+     
       const bar = socialRef.current;
 
       if (bar) {
@@ -99,7 +98,7 @@ const Hero = () => {
         </aside>
       </section>
 
-      {/* Fixed arrows - خارج قسم Hero */}
+    
       <div className="hero__arrows">
         <button
           className="hero__arrow hero__arrow--up"
